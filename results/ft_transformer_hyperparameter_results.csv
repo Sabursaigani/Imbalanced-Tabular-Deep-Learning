@@ -1,0 +1,9 @@
+Model,Trial,Parameters,Best Epoch,Accuracy (%),Macro-F1 (%),Balanced Accuracy (%),Low-Class Recall (%),Training Time (Seconds)
+Standard FT-Transformer,0,"{'n_blocks': 2, 'd_block': 64, 'learning_rate': 0.0001}",9,77.44107744107744,44.937179569631816,44.609125254286546,0.0,
+Standard FT-Transformer,1,"{'n_blocks': 2, 'd_block': 32, 'learning_rate': 0.0001}",34,79.12457912457911,46.4854910563161,45.7473602634893,0.0,27.69770888700009
+Standard FT-Transformer,2,"{'n_blocks': 2, 'd_block': 128, 'learning_rate': 0.0001}",9,79.12457912457911,55.511887220933566,51.350233608298126,15.384615384615385,38.79038077500013
+Standard FT-Transformer,3,"{'n_blocks': 3, 'd_block': 64, 'learning_rate': 0.0002}",23,77.27272727272727,54.83973313861793,50.76267334331851,19.230769230769234,51.62691990400003
+Weighted FT-Transformer,0,"{'n_blocks': 2, 'd_block': 64, 'learning_rate': 0.0001}",31,64.98316498316498,52.88774604937099,62.40489869522127,42.30769230769231,
+Weighted FT-Transformer,1,"{'n_blocks': 2, 'd_block': 32, 'learning_rate': 0.0001}",3,68.18181818181817,53.74827809140318,58.85420159613708,30.76923076923077,8.448765445999925
+Weighted FT-Transformer,2,"{'n_blocks': 2, 'd_block': 128, 'learning_rate': 0.0001}",18,66.16161616161617,54.03322709362054,63.600697471665214,50.0,59.91645774400013
+Weighted FT-Transformer,3,"{'n_blocks': 3, 'd_block': 64, 'learning_rate': 0.0002}",27,70.53872053872054,56.243507393147304,62.60199405360696,46.15384615384615,58.26701511700003
