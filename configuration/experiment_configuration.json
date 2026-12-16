@@ -1,0 +1,28 @@
+{
+    "random_seed": 42,
+    "training_samples": 2772,
+    "validation_samples": 594,
+    "test_samples": 595,
+    "numerical_features": 11,
+    "classes": [
+        "Low",
+        "Medium",
+        "High"
+    ],
+    "class_weights": [
+        7.636363636363637,
+        0.4455159112825458,
+        1.6013864818024264
+    ],
+    "model_architectures": 5,
+    "original_configurations": 10,
+    "additional_trials": 30,
+    "total_configurations": 40,
+    "selected_models": 10,
+    "selection_metric": "Validation Macro-F1",
+    "train_validation_overlap": 0,
+    "train_test_overlap": 0,
+    "validation_test_overlap": 0,
+    "device": "cpu",
+    "python_version": "3.13.18"
+}
